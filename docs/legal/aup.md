@@ -16,7 +16,7 @@ askFinz reserves the right to investigate suspected violations of this AUP and, 
 
 ### 5. Reporting Violations
 
-If you become aware of a violation of this AUP, please report it to abuse@askfinz.ai. For security vulnerabilities, refer to our Responsible Disclosure Policy at askfinz.ai/legal/responsible-disclosure.
+If you become aware of a violation of this AUP, please report it to abuse (at) askfinz.ai. For security vulnerabilities, refer to our Responsible Disclosure Policy at askfinz.ai/legal/responsible-disclosure.
 
 ### 6. Changes to This Policy
 

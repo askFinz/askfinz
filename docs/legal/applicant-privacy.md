@@ -16,7 +16,7 @@ We do not share applicant data with external parties for marketing or any non-re
 
 ### 6. Your Rights
 
-To exercise these rights, email privacy@askfinz.ai with subject line "Applicant Data Request."
+To exercise these rights, email privacy (at) askfinz.ai with subject line "Applicant Data Request."
 
 ## Related
 

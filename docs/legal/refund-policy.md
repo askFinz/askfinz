@@ -24,7 +24,7 @@ Where askFinz offers a free trial period, no charge is made until the trial conv
 
 ### 5. Billing Errors
 
-If you believe you have been charged in error — for example, charged twice for the same period, charged an incorrect amount, or charged after a confirmed cancellation — please contact billing@askfinz.ai within 14 days of the charge with details of the transaction.
+If you believe you have been charged in error — for example, charged twice for the same period, charged an incorrect amount, or charged after a confirmed cancellation — please contact billing (at) askfinz.ai within 14 days of the charge with details of the transaction.
 
 ### 6. Exceptions Required by Law
 

@@ -24,7 +24,7 @@ Each record and passage keeps a link to the page it was read from. When you rely
 
 ### 5. Publishers and removal
 
-If you publish material that appears in a collection and want it corrected or removed, email legal@askfinz.ai with the address of the page concerned. We will act on a valid request without undue delay.
+If you publish material that appears in a collection and want it corrected or removed, email legal (at) askfinz.ai with the address of the page concerned. We will act on a valid request without undue delay.
 
 ### 6. Accuracy
 

@@ -8,7 +8,7 @@ The askFinz Responsible Disclosure Policy. Read our legal terms, policies and co
 
 ### 2. How to Report
 
-Please report security vulnerabilities by emailing security@askfinz.ai. Include:
+Please report security vulnerabilities by emailing security (at) askfinz.ai. Include:
 
 ### 3. Our Commitments to You
 

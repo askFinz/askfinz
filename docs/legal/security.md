@@ -12,7 +12,7 @@ askFinz maintains a documented Incident Response Plan that covers:
 
 ### 11. Reporting a Security Concern
 
-To report a security vulnerability, please follow our Responsible Disclosure Policy at askfinz.ai/legal/responsible-disclosure or email security@askfinz.ai directly.
+To report a security vulnerability, please follow our Responsible Disclosure Policy at askfinz.ai/legal/responsible-disclosure or email security (at) askfinz.ai directly.
 
 ## Related
 
